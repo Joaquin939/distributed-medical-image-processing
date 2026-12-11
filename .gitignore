@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Compiled libraries
+*.dylib
+*.so
+
+# Dataset
+data/
+
+# Processed images and metadata
+results/sequential/
+results/mpi_static/
+results/mpi_dynamic/
+
+# Benchmark logs and archives
+results/benchmarks/logs/
+results/benchmarks/archive_*/
